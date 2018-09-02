@@ -1,11 +1,14 @@
 # HTML Hypertext Markup Language
 
-## I. Introduction
+## Table of Content
+1. [Introduction](#introduction)
+
+## 1. Introduction
 1. **Definition**
 2. **Real World Examples**
 3. **Map of Technology**
 
-## II. Tools
+## 2. Tools
 
 1. **Text Editor**
    * [Atom](https://atom.io/)
@@ -18,13 +21,13 @@
    * [Mozilla Firefox](https://www.google.com/chrome/)
    * [Opera](https://www.opera.com/)
 
-## III. Syntax and Grammar
+## 3. Syntax and Grammar
 
 1. **Structure and Hierarchy**
 2. **Tag**
 3. **Comment**
 
-## IV. Typography
+## 4. Typography
 
 1. **Heading**
 2. **Paragraph**
@@ -33,23 +36,23 @@
 5. **Strong & Emphasis**
 6. **Span**
 
-## V. Links
+## 5. Links
 
 1. **Eksternal Link**
 2. **Internal Link**
 
-## VI. Graphic and Video
+## 6. Graphic and Video
 
 1. **Image Types**
 2. **Image Link**
 3. **Video Embedded**
 
-## VI. Table
+## 7. Table
 
 1. **Simple Table**
 2. **Complex Table**
 
-## VII. Form
+## 8. Form
 
 1. **Label**
 2. **Input**
@@ -59,12 +62,12 @@
 6. **Checkbox**
 7. **Button**
 
-## VIII. Topography
+## 9. Topography
 
 1. **Div**
 2. **Grid**
 
-## IX. HTML5
+## 10. HTML5
 
 1. **Header**
 2. **Nav**
@@ -74,10 +77,10 @@
 6. **Aside**
 7. **Footer**
 
-## X. Accessibility
+## 11. Accessibility
 
 1. [The A11y Project](https://a11yproject.com/)
 
-## XI. Project
+## 12. Project
 
 1. Personal Website
