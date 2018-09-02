@@ -21,8 +21,8 @@
 ## III. Syntax and Grammar
 
 1. **Structure and Hierarchy**
-2. **HTML Tag**
-3. **HTML Comment**
+2. **Tag**
+3. **Comment**
 
 ## IV. Typography
 
