@@ -36,7 +36,7 @@
 ## V. Links
 
 1. **Eksternal Link**
-2. **Interrnal Link**
+2. **Internal Link**
 
 ## VI. Graphic and Video
 
