@@ -1,4 +1,4 @@
-* [**Home**](../)
+* [**Home**](../wiki)
 * **Curriculum**
   * [**HTML**](../HTML)
   * [**CSS**](../CSS)
