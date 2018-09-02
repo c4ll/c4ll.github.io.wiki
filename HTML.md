@@ -19,7 +19,7 @@
 2. **Real World Examples**
 3. **Map of Technology**
 
-## 2. Tools [^](#table-of-content)
+## 2. Tools
 
 1. **Text Editor**
    * [Atom](https://atom.io/)
@@ -32,11 +32,15 @@
    * [Mozilla Firefox](https://www.google.com/chrome/)
    * [Opera](https://www.opera.com/)
 
+[^ top](#table-of-content)
+
 ## 3. Syntax and Grammar
 
 1. **Structure and Hierarchy**
 2. **Tag**
 3. **Comment**
+
+[^ top](#table-of-content)
 
 ## 4. Typography
 
@@ -47,10 +51,14 @@
 5. **Strong & Emphasis**
 6. **Span**
 
+[^ top](#table-of-content)
+
 ## 5. Links
 
 1. **Eksternal Link**
 2. **Internal Link**
+
+[^ top](#table-of-content)
 
 ## 6. Graphic and Video
 
@@ -58,10 +66,14 @@
 2. **Image Link**
 3. **Video Embedded**
 
+[^ top](#table-of-content)
+
 ## 7. Table
 
 1. **Simple Table**
 2. **Complex Table**
+
+[^ top](#table-of-content)
 
 ## 8. Form
 
@@ -73,10 +85,14 @@
 6. **Checkbox**
 7. **Button**
 
+[^ top](#table-of-content)
+
 ## 9. Topography
 
 1. **Div**
 2. **Grid**
+
+[^ top](#table-of-content)
 
 ## 10. HTML5
 
@@ -88,10 +104,16 @@
 6. **Aside**
 7. **Footer**
 
+[^ top](#table-of-content)
+
 ## 11. Accessibility
 
 1. [The A11y Project](https://a11yproject.com/)
 
+[^ top](#table-of-content)
+
 ## 12. Project
 
 1. Personal Website
+
+[^ top](#table-of-content)
