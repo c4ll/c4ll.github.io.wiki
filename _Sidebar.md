@@ -1,10 +1,10 @@
 * [**Home**](../wiki)
 * **Explicit Curriculum**
-  * [**HTML**](../HTML)
-  * [**CSS**](../CSS)
-  * [**JavaScript**](../JavaScript)
-  * [**React JS**](../React-JS)
-  * [**React Native**](../React-Native)
+  * [**HTML**](../wiki/HTML)
+  * [**CSS**](../wiki/CSS)
+  * [**JavaScript**](../wiki/JavaScript)
+  * [**React JS**](../wiki/React-JS)
+  * [**React Native**](../wiki/React-Native)
 * **Hidden Curriculum**
   * **Collaboration**
   * **Communication**
