@@ -1,6 +1,4 @@
-# HTML Hypertext Markup Language 
-
-<script src="https://gist.github.com/yudiutomo/dcda934073b28aa11700de3c3ec76aec.js"></script>
+# HTML Hypertext Markup Language
 
 ## I. Introduction
 1. **Definition**
