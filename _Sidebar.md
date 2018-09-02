@@ -6,8 +6,8 @@
   * [**React JS**](../React-JS)
   * [**React Native**](../React-Native)
 * **Hidden Curriculum**
-  * [**Collaboration**]
-  * [**Communication**]
-  * [**Empathy**]
-  * [**Problem Solver**]
+  * **Collaboration**
+  * **Communication**
+  * **Empathy**
+  * **Problem Solver**
 * **Final Project**
