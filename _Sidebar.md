@@ -1,1 +1,8 @@
-This is sidebar
+* [**Home**](../)
+* **Curriculum**
+  * [HTML](../HTML)
+  * [CSS](../CSS)
+  * [JavaScript](../JavaScript)
+  * [React JS](../React-JS)
+  * [React Native](../React-Native)
+* **Final Project**
