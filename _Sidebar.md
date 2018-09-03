@@ -1,7 +1,7 @@
 * [**Home**](../wiki)
 * **Requirements**
-  * **Accounts**
-  * **Tools**
+  * [**Accounts**](../wiki/Accounts)
+  * [**Tools**](../wiki/Tools)
 * **Main Curriculum**
   * [**HTML**](../wiki/HTML)
   * [**CSS**](../wiki/CSS)
@@ -19,6 +19,6 @@
   * **Communication**
   * **Empathy**
   * **Problem Solver**
-* **Final Project**
-* **Certifications**
+* [**Final Project**](../wiki/Certification)
+* [**Certifications**](../wiki/Certification)
 * **Career Guide**
