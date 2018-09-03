@@ -2,6 +2,7 @@
 * **Requirements**
   * [**Accounts**](../wiki/Accounts)
   * [**Tools**](../wiki/Tools)
+* [**Schedule**](../wiki/Schedule)
 * **Main Curriculum**
   * [**HTML**](../wiki/HTML)
   * [**CSS**](../wiki/CSS)
