@@ -108,12 +108,12 @@
 
 ## 11. Accessibility
 
-1. [The A11y Project](https://a11yproject.com/)
+1. [**The A11y Project**](https://a11yproject.com/)
 
 [^ top](#table-of-content)
 
 ## 12. Project
 
-1. Personal Website
+1. **Personal Website**
 
 [^ top](#table-of-content)
