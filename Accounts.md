@@ -9,15 +9,6 @@
 6. [LinkedIn](#2-linkedin)
 7. [YouTube](#2-youtube)
 
-https://freecodecamp.org/
-https://www.genymotion.com/
-https://github.com/
-https://gist.github.com/
-https://gmail.com/
-https://www.linkedin.com/
-https://www.youtube.com/
-
-
 ## 1. **Gmail**
    * [Gmail](https://gmail.com/)
 
