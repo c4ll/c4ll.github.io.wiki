@@ -24,3 +24,7 @@
 * [**Final Project**](../wiki/Final-Project)
 * [**Certifications**](../wiki/Certifications)
 * **Career Guide**
+  * **Curriculum Vitae**
+  * **Resume**
+  * **Cover Letter**
+  * **Interview**
