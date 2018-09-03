@@ -1,4 +1,10 @@
 * [**Home**](../wiki)
+* **Prerequisite**
+  * **Gmail**
+  * **LinkedIn**
+  * **Youtube**
+  * **GitHub**
+  * **FreeCodeCamp**
 * **Main Curriculum**
   * [**HTML**](../wiki/HTML)
   * [**CSS**](../wiki/CSS)
