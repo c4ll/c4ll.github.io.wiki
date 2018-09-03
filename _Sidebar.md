@@ -1,8 +1,7 @@
-### [Home](../wiki)
+### Requirements
 
-* **Requirements**
-  * [**Accounts**](../wiki/Accounts)
-  * [**Tools**](../wiki/Tools)
+* [**Accounts**](../wiki/Accounts)
+* [**Tools**](../wiki/Tools)
 * [**Schedule**](../wiki/Schedule)
 * [**Measurement**](../wiki/Measurement)
 
@@ -26,9 +25,11 @@
   * **Empathy**
   * **Problem Solver**
 * [**Final Project**](../wiki/Final-Project)
+
+## Career
+
 * [**Certifications**](../wiki/Certifications)
-* **Career Guide**
-  * **Curriculum Vitae**
-  * **Resume**
-  * **Cover Letter**
-  * **Interview**
+* **Curriculum Vitae**
+* **Resume**
+* **Cover Letter**
+* **Interview**
