@@ -1,11 +1,11 @@
-### Requirements
+## Requirements
 
 * [**Accounts**](../wiki/Accounts)
 * [**Tools**](../wiki/Tools)
 * [**Schedule**](../wiki/Schedule)
 * [**Measurement**](../wiki/Measurement)
 
-### Curriculum
+## Curriculum
 
 * **Main Curriculum**
   * [**HTML**](../wiki/HTML)
@@ -24,7 +24,12 @@
   * **Communication**
   * **Empathy**
   * **Problem Solver**
-* [**Final Project**](../wiki/Final-Project)
+
+## Final Project
+
+* **Website Static**
+* **Website Dynamic**
+* **Application**
 
 ## Career
 
