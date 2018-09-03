@@ -1,13 +1,12 @@
-## Test
+### [Home](../wiki)
 
-* [**Home**](../wiki)
 * **Requirements**
   * [**Accounts**](../wiki/Accounts)
   * [**Tools**](../wiki/Tools)
 * [**Schedule**](../wiki/Schedule)
 * [**Measurement**](../wiki/Measurement)
 
-## Curriculum
+### Curriculum
 
 * **Main Curriculum**
   * [**HTML**](../wiki/HTML)
