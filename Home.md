@@ -1,9 +1,12 @@
-* [**Home**](../wiki)
-* **Requirements**
-  * [**Accounts**](../wiki/Accounts)
-  * [**Tools**](../wiki/Tools)
+## Requirements
+
+* [**Accounts**](../wiki/Accounts)
+* [**Tools**](../wiki/Tools)
 * [**Schedule**](../wiki/Schedule)
 * [**Measurement**](../wiki/Measurement)
+
+## Curriculum
+
 * **Main Curriculum**
   * [**HTML**](../wiki/HTML)
   * [**CSS**](../wiki/CSS)
@@ -21,10 +24,17 @@
   * **Communication**
   * **Empathy**
   * **Problem Solver**
-* [**Final Project**](../wiki/Final-Project)
+
+## Final Project
+
+* **Website Static**
+* **Website Dynamic**
+* **Application**
+
+## Career
+
 * [**Certifications**](../wiki/Certifications)
-* **Career Guide**
-  * **Curriculum Vitae**
-  * **Resume**
-  * **Cover Letter**
-  * **Interview**
+* **Curriculum Vitae**
+* **Resume**
+* **Cover Letter**
+* **Interview**
