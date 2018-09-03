@@ -11,9 +11,9 @@
 * **Supported Curriculum**
   * [**Copywriting**](../wiki/Copywriting)
   * [**Presentation**](../wiki/Presentation)
+  * [**Digital Marketing**](../wiki/Digital-Marketing)
   * [**SEO**](../wiki/SEO)
-  * [**UI**](../wiki/UI)
-  * [**UX**](../wiki/UX)
+  * [**UI / UX**](../wiki/UIUX)
   * [**Git**](../wiki/Git)
 * **Hidden Curriculum**
   * **Collaboration**
