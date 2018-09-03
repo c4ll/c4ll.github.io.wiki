@@ -27,6 +27,8 @@
    * [Sublime Text](https://www.sublimetext.com/)
    * [Visual Studio Code](https://code.visualstudio.com/)
 
+[^ top](#table-of-content)
+
 2. **Browser**
    * [Google Chrome](https://www.google.com/chrome/)
    * [Mozilla Firefox](https://www.google.com/chrome/)
