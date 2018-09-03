@@ -2,7 +2,6 @@
 
 ## Table of Content
 1. [Introduction](#1-introduction)
-2. [Tools](#2-tools)
 3. [Syntax and Grammar](#3-syntax-and-grammar)
 4. [Typography](#4-typography)
 5. [Link](#5-link)
@@ -21,24 +20,7 @@
 
 [^ top](#table-of-content)
 
-## 2. Tools
-
-1. **Text Editor**
-   * [Atom](https://atom.io/)
-   * [Brackets](http://brackets.io/)
-   * [Sublime Text](https://www.sublimetext.com/)
-   * [Visual Studio Code](https://code.visualstudio.com/)
-
-[^ top](#table-of-content)
-
-2. **Browser**
-   * [Google Chrome](https://www.google.com/chrome/)
-   * [Mozilla Firefox](https://www.google.com/chrome/)
-   * [Opera](https://www.opera.com/)
-
-[^ top](#table-of-content)
-
-## 3. Syntax and Grammar
+## 2. Syntax and Grammar
 
 1. **Structure and Hierarchy**
 2. **Tag**
@@ -46,7 +28,7 @@
 
 [^ top](#table-of-content)
 
-## 4. Typography
+## 3. Typography
 
 1. **Heading**
 2. **Paragraph**
@@ -57,14 +39,14 @@
 
 [^ top](#table-of-content)
 
-## 5. Links
+## 4. Links
 
 1. **Eksternal Link**
 2. **Internal Link**
 
 [^ top](#table-of-content)
 
-## 6. Graphic and Video
+## 5. Graphic and Video
 
 1. **Image Types**
 2. **Image Link**
@@ -72,14 +54,14 @@
 
 [^ top](#table-of-content)
 
-## 7. Table
+## 6. Table
 
 1. **Simple Table**
 2. **Complex Table**
 
 [^ top](#table-of-content)
 
-## 8. Form
+## 7. Form
 
 1. **Label**
 2. **Input**
@@ -91,14 +73,14 @@
 
 [^ top](#table-of-content)
 
-## 9. Topography
+## 8. Topography
 
 1. **Div**
 2. **Grid**
 
 [^ top](#table-of-content)
 
-## 10. HTML5
+## 9. HTML5
 
 1. **Header**
 2. **Nav**
@@ -110,13 +92,13 @@
 
 [^ top](#table-of-content)
 
-## 11. Accessibility
+## 10. Accessibility
 
 1. [**The A11y Project**](https://a11yproject.com/)
 
 [^ top](#table-of-content)
 
-## 12. Project
+## 11. Project
 
 1. **Personal Website**
 
