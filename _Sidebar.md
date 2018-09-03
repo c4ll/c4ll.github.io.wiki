@@ -19,6 +19,6 @@
   * **Communication**
   * **Empathy**
   * **Problem Solver**
-* [**Final Project**](../wiki/Certification)
-* [**Certifications**](../wiki/Certification)
+* [**Final Project**](../wiki/Final-Project)
+* [**Certifications**](../wiki/Certifications)
 * **Career Guide**
