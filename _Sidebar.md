@@ -21,4 +21,5 @@
   * **Empathy**
   * **Problem Solver**
 * **Final Project**
-* **References**
+* **Certifications**
+* **Career Guide**
