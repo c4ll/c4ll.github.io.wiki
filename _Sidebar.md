@@ -3,6 +3,7 @@
   * [**Accounts**](../wiki/Accounts)
   * [**Tools**](../wiki/Tools)
 * [**Schedule**](../wiki/Schedule)
+* [**Measurement**](../wiki/Measurement)
 * **Main Curriculum**
   * [**HTML**](../wiki/HTML)
   * [**CSS**](../wiki/CSS)
