@@ -23,6 +23,17 @@
 ## 2. Syntax and Grammar
 
 1. **Structure and Hierarchy**
+  ```html
+  <!DOCTYPE html>
+  <html>
+    <head>
+      <title>This is a title</title>
+    </head>
+    <body>
+      <p>Hello world!</p>
+    </body>
+  </html>
+  ```
 2. **Tag**
 3. **Comment**
 
