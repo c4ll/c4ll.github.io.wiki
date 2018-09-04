@@ -15,6 +15,7 @@
 
 ## 1. Introduction
 1. **Definition**
+> Hypertext Markup Language (HTML) is the standard markup language for creating web pages and web applications. With Cascading Style Sheets (CSS) and JavaScript, it forms a triad of cornerstone technologies for the World Wide Web.
 2. **Real World Examples**
 3. **Map of Technology**
 
@@ -23,19 +24,34 @@
 ## 2. Syntax and Grammar
 
 1. **Structure and Hierarchy**
-  ```html
-  <!DOCTYPE html>
-  <html>
-    <head>
-      <title>This is a title</title>
-    </head>
-    <body>
-      <p>Hello world!</p>
-    </body>
-  </html>
-  ```
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>This is a title</title>
+  </head>
+  <body>
+    <p>Hello world!</p>
+  </body>
+</html>
+```
 2. **Tag**
 3. **Comment**
+```html
+<!-- This is a comment -->
+```
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>This is a title</title>
+  </head>
+  <body>
+    <!-- This is a paragraph -->
+    <p>Hello world!</p>
+  </body>
+</html>
+```
 
 [^ top](#table-of-content)
 
