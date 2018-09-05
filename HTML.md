@@ -22,10 +22,10 @@ and JavaScript, it forms a triad of cornerstone technologies for the World Wide 
 ```
 2. **Real World Examples**
 ```
-https://www.facebook.com
-google.com
-instagram.com
-youtube.com
+www.facebook.com
+www.google.com
+www.instagram.com
+www.youtube.com
 ```
 3. **Map of Technology**
 ![Image of HTML, CSS and JavaScript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
@@ -63,7 +63,8 @@ youtube.com
 3. **Comment**
 ```html
 <!-- This is one comment -->
-
+```
+```html
 <!-- 
     This is multiple line comment 
     This is multiple line comment 
@@ -93,6 +94,25 @@ youtube.com
 ## 3. Typography
 
 1. **Heading**
+
+# heading 1
+`<h1>Heading 1</h1>`
+
+## heading 2
+`<h2>Heading 2</h2>`
+
+### heading 3
+`<h3>Heading 3</h3>`
+
+### heading 4
+`<h4>Heading 4</h4>`
+
+### heading 5
+`<h5>Heading 5</h5>`
+
+### heading 6
+`<h6>Heading 6</h6>`
+
 2. **Paragraph**
 3. **List**
 4. **Blockquote**
