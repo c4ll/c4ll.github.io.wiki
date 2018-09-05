@@ -34,7 +34,7 @@
     ```
 
 3. **Map of Technology**
-    ![Image of HTML, CSS and JavaScript] (https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
+![Image of HTML, CSS and JavaScript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
 
 [^ top](#table-of-content)
 
@@ -54,17 +54,25 @@
     ```
 
 2. **Tag**
+    * Double Tags
     ```html
     <h1>This is a heading 1</h1>
     <p>This is a paragraph</p>
     ```
+    * Single Tag
     ```html
-    <img src="html.jpg">
-    <img src="html.jpg" />
+    <img>
+    <img />
     ```
+    * Tag Attribute
+    ```html
+    <p class="blue">
+    <img src="doraemon.jpg">
+    ```
+    * Nested Tag
     ```html
     <p>
-        <img src="html.jpg">
+        <img src="doraemon.jpg">
     </p>
     ```
 
