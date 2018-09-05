@@ -19,6 +19,7 @@
     ```html
     Hypertext Markup Language (HTML) is the standard markup language for 
     creating web pages and web applications. 
+    ```
     ```html
     With Cascading Style Sheets (CSS) and JavaScript, 
     it forms a triad of cornerstone technologies for the World Wide Web.
@@ -102,26 +103,18 @@
 
 1. **Heading**
 
-    * # H1 `<h1>`
-    * ## H2 `<h2>`
-    * ### H3 `<h3>`
-    * #### H4 `<h4>`
-    * ##### H5 `<h5>`
-    * ###### H6 `<h6>`
+    # H1 `<h1>`
+    ## H2 `<h2>`
+    ### H3 `<h3>`
+    #### H4 `<h4>`
+    ##### H5 `<h5>`
+    ###### H6 `<h6>`
 
 2. **Paragraph**
 
-```html
-<p>
-```
-> This is test
->> This is another test
-+ This is test again
-   + ```This is last test```
-       + ```
-         hi
-         hi lagi
-         ```
+    ```html
+     <p>
+    ```
 
 3. **List**
 4. **Blockquote**
