@@ -22,7 +22,7 @@ and JavaScript, it forms a triad of cornerstone technologies for the World Wide 
 ```
 2. **Real World Examples**
 ```
-facebook.com
+https://www.facebook.com
 google.com
 instagram.com
 youtube.com
