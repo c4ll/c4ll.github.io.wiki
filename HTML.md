@@ -15,8 +15,18 @@
 
 ## 1. Introduction
 1. **Definition**
-> Hypertext Markup Language (HTML) is the standard markup language for creating web pages and web applications. With Cascading Style Sheets (CSS) and JavaScript, it forms a triad of cornerstone technologies for the World Wide Web.
+```
+Hypertext Markup Language (HTML) is the standard markup language for 
+creating web pages and web applications. With Cascading Style Sheets (CSS) 
+and JavaScript, it forms a triad of cornerstone technologies for the World Wide Web.
+```
 2. **Real World Examples**
+```
+facebook.com
+google.com
+instagram.com
+youtube.com
+```
 3. **Map of Technology**
 
 [^ top](#table-of-content)
