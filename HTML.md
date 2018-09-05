@@ -28,6 +28,7 @@ instagram.com
 youtube.com
 ```
 3. **Map of Technology**
+![Image of HTML, CSS and JavaScript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
 
 [^ top](#table-of-content)
 
