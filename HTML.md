@@ -47,9 +47,27 @@ youtube.com
 </html>
 ```
 2. **Tag**
+```html
+<h1>This is a heading 1</h1>
+<p>This is a paragraph</p>
+```
+```html
+<img src="html.jpg">
+<img src="html.jpg" />
+```
+```html
+<p>
+  <img src="html.jpg">
+</p>
+```
 3. **Comment**
 ```html
-<!-- This is a comment -->
+<!-- This is one comment -->
+
+<!-- 
+    This is multiple line comment 
+    This is multiple line comment 
+-->
 ```
 ```html
 <!DOCTYPE html>
