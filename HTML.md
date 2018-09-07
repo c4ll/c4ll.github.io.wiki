@@ -194,16 +194,6 @@
 
 [^ top](#table-of-content)
 
-## 5. Link
-
-    ```html
-    <a>This is a link</a>
-    <em>This is an italic text</em>
-    <strong>This is a bold text</strong>
-    ```
-
-[^ top](#table-of-content)
-
 ## 6. Graphic and Video
 
 1. **Image Types**
