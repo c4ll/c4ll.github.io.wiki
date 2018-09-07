@@ -57,8 +57,8 @@
     ```
     > #### Full Stack Developer Road Map
     > ##### Backend Developer
-    > ##### <h2>Frontend Developer</h2>
-    > ##### <h2>Digital Marketing</h2>
+    > ##### Frontend Developer
+    > ##### Digital Marketing
 
 2. **Tag**
      
@@ -90,15 +90,6 @@
 
 3. **Comment**
     ```html
-    <!-- This is one comment -->
-    ```
-    ```html
-    <!-- 
-    This is multiple line comment 
-    This is multiple line comment 
-    -->
-    ```
-    ```html
     <!DOCTYPE html>
     <html>
         <head>
@@ -124,7 +115,7 @@
 1. **Heading**
  
     ```html
-    <!-- This is an unordered list -->
+    <!-- These are headings -->
     <h1>H1 Heading 1</h1>
     <h2>H2 Heading 2</h2>
     <h3>H3 Heading 3</h3>
@@ -183,11 +174,11 @@
     ```html
     <blockquote>
         Education is the most powerful weapon which you can use to change the world.
-        ~ Nelson Mandela
+        ~Nelson Mandela
     <blockquote>
     ```
     > Education is the most powerful weapon which you can use to change the world.
-    > ~ Nelson Mandela
+    > ~Nelson Mandela
 
 5. **Inline Tags**
 
@@ -199,17 +190,17 @@
 
 ## 4. Links
 
-1. **Eksternal Link**
+    ```html
+    <!-- These are external links -->
+    <a href="http://www.google.com">This is a link to Google</a>
+    <a href="http://www.facebook.com">This is a link to Facebook</a>
+    ```
 
-```html
-<a href="http://www.google.com">This is a link</a>
-```
-
-2. **Internal Link**
-
-```html
-<a href="about-us.html">This is a link</a>
-```
+    ```html
+    <!-- These are internal links -->
+    <a href="about-us.html">This is a link to About Us page</a>
+    <a href="contact-us.html">This is a link to Contact Us page</a>
+    ```
 
 [^ top](#table-of-content)
 
