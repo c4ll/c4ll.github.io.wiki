@@ -196,19 +196,9 @@
 ## 4. Links
 
     ```html
-    <a href="http://www.google.com">This is a link to Google</a>
-    ```
-
-    ```html
     <!-- These are external links -->
     <a href="http://www.google.com">This is a link to Google</a>
     <a href="http://www.facebook.com">This is a link to Facebook</a>
-    ```
-
-    ```html
-    <!-- These are internal links -->
-    <a href="about-us.html">This is a link to About Us page</a>
-    <a href="contact-us.html">This is a link to Contact Us page</a>
     ```
 
 [^ top](#table-of-content)
