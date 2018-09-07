@@ -78,7 +78,7 @@
     ```
  
     ```html
-    <!-- Tags with Attributes -->
+    <!-- Tags with attributes -->
     <p class="blue">
     <img src="doraemon.jpg">
     ```
@@ -159,7 +159,8 @@
         <li>Pluto</li>
         <li>Comets</li>
     </ol>
-
+    ```
+    ```html
     <!-- This is an unordered list of the Programming Languages -->
     <ol>
         <li>Some of the Programming Languages</li>
