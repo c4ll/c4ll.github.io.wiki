@@ -54,22 +54,26 @@
     ```
 
 2. **Tag**
-    * Double Tags
+     
     ```html
+    <!-- Double Tags -->
     <h1>This is a heading 1</h1>
     <p>This is a paragraph</p>
     ```
-    * Single Tag
+
     ```html
+    <!-- Single Tag -->
     <img>
     <img />
     ```
-    * Tag Attribute
+ 
     ```html
+    <!-- Tag with Attribute -->
     <p class="blue">
     <img src="doraemon.jpg">
     ```
-    * Nested Tag
+
+    <!-- Nested Tag Attribute -->
     ```html
     <p>
         <img src="doraemon.jpg">
@@ -110,13 +114,22 @@
 ## 3. Typography
 
 1. **Heading**
+ 
+    ```html
+    H1 <h1>H1</h1>
+    H2 <h2>H2</h2>
+    H3 <h3>H3</h3>
+    H4 <h4>H4</h4>
+    H5 <h5>H5</h5>
+    H6 <h6>H6</h6>
+    ```
 
-    # H1 `<h1>`
-    ## H2 `<h2>`
-    ### H3 `<h3>`
-    #### H4 `<h4>`
-    ##### H5 `<h5>`
-    ###### H6 `<h6>`
+    > # H1
+    > ## H2
+    ### H3
+    #### H4
+    ##### H5
+    ###### H6
 
 2. **Paragraph**
 
