@@ -194,6 +194,12 @@
 
 [^ top](#table-of-content)
 
+## 5. Links
+
+    ```html
+    <a href="http://google.com">This is a link</a>
+    ```
+
 ## 6. Graphic and Video
 
 1. **Image Types**
