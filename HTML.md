@@ -196,9 +196,9 @@
 ## 4. Links
 
     ```html
-    <!-- These are external links -->
-    <a href="http://www.google.com">This is a link to Google</a>
-    <a href="http://www.facebook.com">This is a link to Facebook</a>
+    <a>This is a link</a>
+    <em>This is an italic text</em>
+    <strong>This is a bold text</strong>
     ```
 
 [^ top](#table-of-content)
