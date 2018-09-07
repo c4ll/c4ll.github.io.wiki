@@ -48,28 +48,28 @@
             <title>This is a title</title>
         </head>
         <body>
-            <h1>Full Stack Developer Road Map</h1>
-            <h2>Backend Developer</h2>
-            <h2>Frontend Developer</h2>
-            <h2>Digital Marketing</h2>
+            <h4>Full Stack Developer Road Map</h4>
+            <h5>Backend Developer</h5>
+            <h5>Frontend Developer</h5>
+            <h5>Digital Marketing</h5>
         </body>
     </html>
     ```
-    > # Full Stack Developer Road Map
-    > ## Backend Developer
-    > ## <h2>Frontend Developer</h2>
-    > ## <h2>Digital Marketing</h2>
+    > #### Full Stack Developer Road Map
+    > ##### Backend Developer
+    > ##### <h2>Frontend Developer</h2>
+    > ##### <h2>Digital Marketing</h2>
 
 2. **Tag**
      
     ```html
-    <!-- Double Tags -->
+    <!-- This is double Tags -->
     <h1>This is a heading 1</h1>
     <p>This is a paragraph</p>
     ```
 
     ```html
-    <!-- Single Tag -->
+    <!-- This is single Tag -->
     <img>
     <img />
     ```
@@ -80,10 +80,11 @@
     <img src="doraemon.jpg">
     ```
 
-    <!-- Nested Tag Attribute -->
+    <!-- Nested Tags -->
     ```html
+    <!-- Nested Tag -->
     <p>
-        <img src="doraemon.jpg">
+        <img src="doraemon.jpg" alt="This is Doraemon image">
     </p>
     ```
 
@@ -123,25 +124,26 @@
 1. **Heading**
  
     ```html
-    <h1>H1</h1>
-    <h2>H2</h2>
-    <h3>H3</h3>
-    <h4>H4</h4>
-    <h5>H5</h5>
-    <h6>H6</h6>
+    <!-- This is an unordered list -->
+    <h1>H1 Heading 1</h1>
+    <h2>H2 Heading 2</h2>
+    <h3>H3 Heading 3</h3>
+    <h4>H4 Heading 4</h4>
+    <h5>H5 Heading 5</h5>
+    <h6>H6 Heading 6</h6>
     ```
 
-    > # H1
-    > ## H2
-    > ### H3
-    > #### H4
-    > ##### H5
-    > ###### H6
+    > # H1 Heading 1
+    > ## H2 Heading 2
+    > ### H3 Heading 3
+    > #### H4 Heading 4
+    > ##### H5 Heading 5
+    > ###### H6 Heading 6
 
 2. **Paragraph**
 
     ```html
-    <!-- This is a sample of paragraph -->
+    <!-- This is a paragraph -->
      <p>Yang memalukan adalah kejahatan, bukan kemiskinan.</p>
     ```
     > Yang memalukan adalah kejahatan, bukan kemiskinan.
@@ -149,26 +151,49 @@
 3. **List**
 
     ```html
-    <!-- This is a sample of ordered list -->
+    <!-- This is an ordered list of the Solar System -->
     <ol>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
+        <li>The Solar System</li>
+        <li>Sun</li>
+        <li>Mercury</li>
+        <li>Venus</li>
+        <li>Earth</li>
+        <li>Mars</li>
+        <li>Jupiter</li>
+        <li>Saturn</li>
+        <li>Uranus</li>
+        <li>Neptune</li>
+        <li>Pluto</li>
+        <li>Comets</li>
     </ol>
 
-    <!-- This is a sample of unordered list -->
+    <!-- This is an unordered list of the Programming Languages -->
     <ol>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
+        <li>Some of the Programming Languages</li>
+        <li>Python</li>
+        <li>Ruby</li>
+        <li>JavaScript</li>
+        <li>PHP</li>
+        <li>Go</li>
     </ol>
     ```
 
 4. **Blockquote**
-5. **Strong & Emphasis**
-6. **Span**
+
+    ```html
+    <blockquote>
+        Education is the most powerful weapon which you can use to change the world.
+        ~ Nelson Mandela
+    <blockquote>
+    ```
+    > Education is the most powerful weapon which you can use to change the world.
+    > ~ Nelson Mandela
+
+5. **Inline Tags**
+
+    ```html
+    
+    ```
 
 [^ top](#table-of-content)
 
