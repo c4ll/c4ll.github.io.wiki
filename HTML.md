@@ -48,10 +48,17 @@
             <title>This is a title</title>
         </head>
         <body>
-            <p>Hello world!</p>
+            <h1>Full Stack Developer Road Map</h1>
+            <h2>Backend Developer</h2>
+            <h2>Frontend Developer</h2>
+            <h2>Digital Marketing</h2>
         </body>
     </html>
     ```
+    > # Full Stack Developer Road Map
+    > ## Backend Developer
+    > ## <h2>Frontend Developer</h2>
+    > ## <h2>Digital Marketing</h2>
 
 2. **Tag**
      
@@ -134,11 +141,31 @@
 2. **Paragraph**
 
     ```html
+    <!-- This is a sample of paragraph -->
      <p>Yang memalukan adalah kejahatan, bukan kemiskinan.</p>
     ```
     > Yang memalukan adalah kejahatan, bukan kemiskinan.
 
 3. **List**
+
+    ```html
+    <!-- This is a sample of ordered list -->
+    <ol>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ol>
+
+    <!-- This is a sample of unordered list -->
+    <ol>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ol>
+    ```
+
 4. **Blockquote**
 5. **Strong & Emphasis**
 6. **Span**
