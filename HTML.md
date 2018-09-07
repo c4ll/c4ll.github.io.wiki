@@ -2,6 +2,7 @@
 
 ## Table of Content
 1. [Introduction](#1-introduction)
+2. [Tools](#2-tools)
 3. [Syntax and Grammar](#3-syntax-and-grammar)
 4. [Typography](#4-typography)
 5. [Link](#5-link)
@@ -38,7 +39,7 @@
 
 [^ top](#table-of-content)
 
-## 2. Syntax and Grammar
+## 3. Syntax and Grammar
 
 1. **Structure and Hierarchy**
     ```html
@@ -112,7 +113,7 @@
 
 [^ top](#table-of-content)
 
-## 3. Typography
+## 4. Typography
 
 1. **Heading**
  
@@ -193,7 +194,7 @@
 
 [^ top](#table-of-content)
 
-## 4. Links
+## 5. Link
 
     ```html
     <a>This is a link</a>
@@ -203,7 +204,7 @@
 
 [^ top](#table-of-content)
 
-## 5. Graphic and Video
+## 6. Graphic and Video
 
 1. **Image Types**
 
@@ -223,7 +224,7 @@
 
 [^ top](#table-of-content)
 
-## 6. Table
+## 7. Table
 
 1. **Simple Table**
 
@@ -270,7 +271,7 @@
 
 [^ top](#table-of-content)
 
-## 7. Form
+## 8. Form
 
 1. **Label**
 2. **Input**
@@ -282,14 +283,14 @@
 
 [^ top](#table-of-content)
 
-## 8. Topography
+## 9. Topography
 
 1. **Div**
 2. **Grid**
 
 [^ top](#table-of-content)
 
-## 9. HTML5
+## 10. HTML5
 
 1. **Header**
 2. **Nav**
@@ -301,13 +302,13 @@
 
 [^ top](#table-of-content)
 
-## 10. Accessibility
+## 11. Accessibility
 
 1. [**The A11y Project**](https://a11yproject.com/)
 
 [^ top](#table-of-content)
 
-## 11. Project
+## 12. Project
 
 1. **Personal Website**
 
