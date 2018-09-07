@@ -134,14 +134,35 @@
 ## 4. Links
 
 1. **Eksternal Link**
+
+```html
+<a href="http://www.google.com">This is a link</a>
+```
+
 2. **Internal Link**
+
+```html
+<a href="about-us.html">This is a link</a>
+```
 
 [^ top](#table-of-content)
 
 ## 5. Graphic and Video
 
 1. **Image Types**
+
+```html
+<img src="doraemon.jpg" alt="This is a picture of Doraemon">
+```
+
 2. **Image Link**
+
+```html
+<a href="">
+    <img src="doraemon.jpg" alt="This is a picture of Doraemon">
+</a>
+```
+
 3. **Video Embedded**
 
 [^ top](#table-of-content)
@@ -149,7 +170,47 @@
 ## 6. Table
 
 1. **Simple Table**
+
+    * One column
+    ```html
+    <table>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+    </table>
+    ```
+
+    * Two columns two rows
+    ```html
+    <table>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+    </table>
+    ```
+
 2. **Complex Table**
+
+    * Two columns two rows
+
+    ```html
+    <table>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+    </table>
+    ```
 
 [^ top](#table-of-content)
 
