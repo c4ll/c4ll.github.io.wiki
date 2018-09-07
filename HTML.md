@@ -69,20 +69,19 @@
     ```
 
     ```html
-    <!-- This is single Tag -->
+    <!-- These are single tags -->
     <img>
     <img />
     ```
  
     ```html
-    <!-- Tag with Attribute -->
+    <!-- Tags with Attributes -->
     <p class="blue">
     <img src="doraemon.jpg">
     ```
 
-    <!-- Nested Tags -->
     ```html
-    <!-- Nested Tag -->
+    <!-- These are nested tags -->
     <p>
         <img src="doraemon.jpg" alt="This is Doraemon image">
     </p>
@@ -183,7 +182,9 @@
 5. **Inline Tags**
 
     ```html
-    
+    <a>This is a link</a>
+    <em>This is an italic text</em>
+    <strong>This is a bold text</strong>
     ```
 
 [^ top](#table-of-content)
