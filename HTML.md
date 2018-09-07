@@ -60,18 +60,21 @@
     > ##### Frontend Developer
     > ##### Digital Marketing
 
-2. **Tag**
+2. **Tags**
      
     ```html
-    <!-- This is double Tags -->
+    <!-- These are double tags -->
     <h1>This is a heading 1</h1>
     <p>This is a paragraph</p>
     ```
 
     ```html
     <!-- These are single tags -->
+    <meta>
     <img>
     <img />
+    <br>
+    <hr>
     ```
  
     ```html
@@ -190,6 +193,10 @@
 [^ top](#table-of-content)
 
 ## 4. Links
+
+    ```html
+    <a href="http://www.google.com">This is a link to Google</a>
+    ```
 
     ```html
     <!-- These are external links -->
