@@ -223,11 +223,11 @@
 
 1. **Image Types**
     
-    > JPG .jpg or .jpeg
-    > PNG .png
-    > GIF .gif
+    > ##### JPG .jpg or .jpeg
+    > ##### PNG .png
+    > ###### GIF .gif
 
-2. **Image Types**
+2. **Image Tags**
     ```html
     <img src="doraemon.jpg" alt="This is an image of Doraemon">
     <img src="doraemon.png" alt="This is an image of Doraemon">
