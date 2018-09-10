@@ -161,17 +161,38 @@
         <li>Comets</li>
     </ol>
     ```
+    
+    * The Solar System
+    * Sun
+    * Mercury
+    * Venus
+    * Earth
+    * Mars
+    * Jupiter
+    * Saturn
+    * Uranus
+    * Neptune
+    * Pluto
+    * Comets
+
     ```html
     <!-- This is an unordered list of the Programming Languages -->
-    <ol>
+    <ul>
         <li>Some of the Programming Languages</li>
         <li>Python</li>
         <li>Ruby</li>
         <li>JavaScript</li>
         <li>PHP</li>
         <li>Go</li>
-    </ol>
+    </ul>
     ```
+  
+    * Some of the Programming Languages
+    * Python
+    * Ruby
+    * JavaScript
+    * PHP
+    * Go
 
 4. **Blockquote**
 
