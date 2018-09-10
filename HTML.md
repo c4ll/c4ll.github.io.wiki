@@ -162,18 +162,18 @@
     </ol>
     ```
     
-    * The Solar System
-    * Sun
-    * Mercury
-    * Venus
-    * Earth
-    * Mars
-    * Jupiter
-    * Saturn
-    * Uranus
-    * Neptune
-    * Pluto
-    * Comets
+    > * The Solar System
+    > * Sun
+    > * Mercury
+    > * Venus
+    > * Earth
+    > * Mars
+    > * Jupiter
+    > * Saturn
+    > * Uranus
+    > * Neptune
+    > * Pluto
+    > * Comets
 
     ```html
     <!-- This is an unordered list of the Programming Languages -->
