@@ -162,8 +162,8 @@
     </ol>
     ```
     
-    >1. The Solar System
-    >2. Sun
+    > 1. The Solar System
+    > 2. Sun
     > 3. Mercury
     > 4. Venus
     > 5. Earth
@@ -208,10 +208,14 @@
 5. **Inline Tags**
 
     ```html
-    <a>This is a link</a>
+    <a href="https://google.com">This is a link</a>
     <em>This is an italic text</em>
     <strong>This is a bold text</strong>
     ```
+
+    > [This is a link](https://google.com)
+    > _This is an italic text_
+    > **This is a bold text**
 
 [^ top](#table-of-content)
 
