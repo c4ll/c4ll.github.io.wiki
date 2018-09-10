@@ -304,12 +304,12 @@
                 <td>2</td>
             </tr> 
         </tbody>
-        <tfooter>
+        <tfoot>
             <tr>
                 <td></td>
                 <td>Total</td>
             </tr>
-        <tfooter> 
+        <tfoot> 
     </table>
     ```
 
