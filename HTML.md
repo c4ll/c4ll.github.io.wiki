@@ -222,20 +222,27 @@
 ## 6. Graphic and Video
 
 1. **Image Types**
+    
+    > JPG .jpg or .jpeg
+    > PNG .png
+    > GIF .gif
 
-```html
-<img src="doraemon.jpg" alt="This is a picture of Doraemon">
-```
+2. **Image Types**
+    ```html
+    <img src="doraemon.jpg" alt="This is an image of Doraemon">
+    <img src="doraemon.png" alt="This is an image of Doraemon">
+    <img src="doraemon.gif" alt="This is an image of Doraemon">
+    ```
 
-2. **Image Link**
+3. **Image Link**
 
-```html
-<a href="">
-    <img src="doraemon.jpg" alt="This is a picture of Doraemon">
-</a>
-```
+    ```html
+    <a href="">
+        <img src="doraemon.jpg" alt="This is a picture of Doraemon">
+    </a>
+    ```
 
-3. **Video Embedded**
+4. **Video Embedded**
 
 [^ top](#table-of-content)
 
