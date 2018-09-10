@@ -162,8 +162,8 @@
     </ol>
     ```
     
-    > 1. The Solar System
-    > 2. Sun
+    >1. The Solar System
+    >2. Sun
     > 3. Mercury
     > 4. Venus
     > 5. Earth
