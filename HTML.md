@@ -318,12 +318,64 @@
 ## 8. Form
 
 1. **Label**
+ 
+    ```html
+    <label for="fullname">Full Name</label>   
+    ```
+
 2. **Input**
-3. **Textarea**
-4. **Option**
-5. **Radio**
-6. **Checkbox**
+
+    ```html
+    <!-- This is an example of simple input -->
+    <input type="text" name="fullname">
+
+    <!-- This is an example of complex input -->
+    <input type="text" name="fullname" id="fullname" placeholder="Name" value="">
+    ```
+
+3. **Radio**
+
+    ```html
+    <input type="radio" name="" value="">
+    <input type="radio" name="" value="">
+    <input type="radio" name="" value="">
+    ```
+
+4. **Checkbox**
+
+    ```html
+    <input type="checkbox" name="" value="">
+    <input type="checkbox" name="" value="">
+    <input type="checkbox" name="" value="">
+    ```
+
+5. **Textarea**
+
+    ```html
+    <!-- This is an example of simple textarea-->
+    <textarea name="fullname"></textarea>
+
+    <!-- This is an example of complex textarea-->
+    <textarea name="fullname" id="fullname" placeholder="Name" value=""></textarea>
+    ```
+
+6. **Select and Option**
+
+    ```html
+    <select name="country">
+        <option value="estonia">Estonia</option>
+        <option value="finland">Finland</option>
+        <option value="iceland">Iceland</option>
+        <option value="others">Others</option>
+    </select>
+    ```
+
 7. **Button**
+
+    ```html
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    ```
 
 [^ top](#table-of-content)
 
@@ -333,6 +385,7 @@
 2. **Grid**
 
 [^ top](#table-of-content)
+
 
 ## 10. HTML5
 
