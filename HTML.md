@@ -260,29 +260,29 @@
 
 1. **Simple Table**
 
-    * One column
-        ```html
-        <table>
-            <tr>
-                <td>1</td>
-                <td>2</td>
-            </tr>
-        </table>
-        ```
+    ```html
+    <!-- One column one row -->
+    <table>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+    </table>
+    ```
 
-    * Two columns two rows
-        ```html
-        <table>
-            <tr>
-                <td>1</td>
-                <td>2</td>
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>4</td>
-            </tr>
-        </table>
-        ```
+    ```html
+    <!-- Two columns two rows -->
+    <table>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+    </table>
+    ```
 
 2. **Complex Table**
 
