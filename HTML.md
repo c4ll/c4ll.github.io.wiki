@@ -219,7 +219,7 @@
 
 [^ top](#table-of-content)
 
-5. **Inline Tags**
+# 5. **Inline Tags**
 
     ```html
     <a href="https://google.com">This is a link</a>
