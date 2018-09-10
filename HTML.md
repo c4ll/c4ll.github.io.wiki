@@ -246,13 +246,13 @@
 
 [^ top](#table-of-content)
 
-### 5. **Inline Tags**
+## 5. Link or Anchor
 
-    ```html
-    <a href="https://google.com">This is a link</a>
-    ```
+```html
+<a href="https://google.com">This is a link</a>
+```
 
-    > [This is a link](https://google.com)
+> [This is a link](https://google.com)
 
 [^ top](#table-of-content)
 
