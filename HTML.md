@@ -219,12 +219,22 @@
 
 [^ top](#table-of-content)
 
+5. **Inline Tags**
+
+    ```html
+    <a href="https://google.com">This is a link</a>
+    ```
+
+    > [This is a link](https://google.com)
+
+[^ top](#table-of-content)
+
 ## 6. Graphic and Video
 
 1. **Image Types**
     
-    > ##### JPG .jpg or .jpeg
-    > ##### PNG .png
+    > ###### JPG .jpg or .jpeg
+    > ###### PNG .png
     > ###### GIF .gif
 
 2. **Image Tags**
