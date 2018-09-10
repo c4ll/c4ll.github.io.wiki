@@ -317,13 +317,23 @@
 
 ## 8. Form
 
-1. **Label**
+1. **Form**
+
+    ```html
+    <form>
+    <!-- Start the form here -->
+    ...
+    <!-- End the form here -->
+    </form>
+    ```
+
+2. **Label**
  
     ```html
     <label for="fullname">Full Name</label>   
     ```
 
-2. **Input**
+3. **Input**
 
     ```html
     <!-- This is an example of simple input -->
@@ -333,7 +343,7 @@
     <input type="text" name="fullname" id="fullname" placeholder="Name" value="">
     ```
 
-3. **Radio**
+4. **Radio**
 
     ```html
     <input type="radio" name="" value="">
@@ -341,7 +351,7 @@
     <input type="radio" name="" value="">
     ```
 
-4. **Checkbox**
+5. **Checkbox**
 
     ```html
     <input type="checkbox" name="" value="">
@@ -349,7 +359,7 @@
     <input type="checkbox" name="" value="">
     ```
 
-5. **Textarea**
+6. **Textarea**
 
     ```html
     <!-- This is an example of simple textarea-->
@@ -359,7 +369,7 @@
     <textarea name="fullname" id="fullname" placeholder="Name" value=""></textarea>
     ```
 
-6. **Select and Option**
+7. **Select and Option**
 
     ```html
     <select name="country">
@@ -370,12 +380,24 @@
     </select>
     ```
 
-7. **Button**
+8. **Button**
 
     ```html
     <button type="submit">Submit</button>
     <button type="reset">Reset</button>
     ```
+
+9. Form Full
+
+   ```html
+   <form>
+      <label for="first-name">First Name</label>
+      <input type="text" name="first-name" id="first-name" placeholder="First name">
+
+      <label for="last-name">Last Name</label>
+      <input type="text" name="last-name" id="last-name" placeholder="Last name">
+   </form>
+   ```
 
 [^ top](#table-of-content)
 
