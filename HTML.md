@@ -219,16 +219,6 @@
 
 [^ top](#table-of-content)
 
-# 5. **Inline Tags**
-
-    ```html
-    <a href="https://google.com">This is a link</a>
-    ```
-
-    > [This is a link](https://google.com)
-
-[^ top](#table-of-content)
-
 ## 6. Graphic and Video
 
 1. **Image Types**
@@ -253,6 +243,16 @@
     ```
 
 4. **Video Embedded**
+
+[^ top](#table-of-content)
+
+## 5. **Inline Tags**
+
+    ```html
+    <a href="https://google.com">This is a link</a>
+    ```
+
+    > [This is a link](https://google.com)
 
 [^ top](#table-of-content)
 
