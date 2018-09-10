@@ -221,17 +221,6 @@
 
 ## 6. Graphic and Video
 
-     ```html
-    <!-- These are single tags -->
-    <meta>
-    <img>
-    <img />
-    <br>
-    <hr>
-    ```
-
-## 6. Graphic and Video
-
 1. **Image Types**
 
 ```html
