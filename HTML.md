@@ -162,18 +162,18 @@
     </ol>
     ```
     
-    > * The Solar System
-    > * Sun
-    > * Mercury
-    > * Venus
-    > * Earth
-    > * Mars
-    > * Jupiter
-    > * Saturn
-    > * Uranus
-    > * Neptune
-    > * Pluto
-    > * Comets
+    > 1. The Solar System
+    > 2. Sun
+    > 3. Mercury
+    > 4. Venus
+    > 5. Earth
+    > 6. Mars
+    > 7. Jupiter
+    > 8. Saturn
+    > 9. Uranus
+    > 10. Neptune
+    > 11. Pluto
+    > 12. Comets
 
     ```html
     <!-- This is an unordered list of the Programming Languages -->
@@ -187,12 +187,12 @@
     </ul>
     ```
   
-    * Some of the Programming Languages
-    * Python
-    * Ruby
-    * JavaScript
-    * PHP
-    * Go
+    > * Some of the Programming Languages
+    > * Python
+    > * Ruby
+    > * JavaScript
+    > * PHP
+    > * Go
 
 4. **Blockquote**
 
