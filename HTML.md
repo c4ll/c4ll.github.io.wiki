@@ -219,6 +219,16 @@
 
 [^ top](#table-of-content)
 
+## 5. Link or Anchor
+
+```html
+<a href="https://google.com">This is a link</a>
+```
+
+> [This is a link](https://google.com)
+
+[^ top](#table-of-content)
+
 ## 6. Graphic and Video
 
 1. **Image Types**
@@ -246,58 +256,60 @@
 
 [^ top](#table-of-content)
 
-## 5. Link or Anchor
-
-```html
-<a href="https://google.com">This is a link</a>
-```
-
-> [This is a link](https://google.com)
-
-[^ top](#table-of-content)
-
 ## 7. Table
 
 1. **Simple Table**
 
     * One column
-    ```html
-    <table>
-        <tr>
-            <td>1</td>
-            <td>2</td>
-        </tr>
-    </table>
-    ```
+        ```html
+        <table>
+            <tr>
+                <td>1</td>
+                <td>2</td>
+            </tr>
+        </table>
+        ```
 
     * Two columns two rows
-    ```html
-    <table>
-        <tr>
-            <td>1</td>
-            <td>2</td>
-        </tr>
-        <tr>
-            <td>3</td>
-            <td>4</td>
-        </tr>
-    </table>
-    ```
+        ```html
+        <table>
+            <tr>
+                <td>1</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>4</td>
+            </tr>
+        </table>
+        ```
 
 2. **Complex Table**
 
-    * Two columns two rows
-
     ```html
     <table>
-        <tr>
-            <td>1</td>
-            <td>2</td>
-        </tr>
-        <tr>
-            <td>3</td>
-            <td>4</td>
-        </tr>
+        <thead>
+            <tr>
+                <th>Judul</th>
+                <th>Judul</th>
+            </tr>
+        <thead>
+        <tbody>
+            <tr> 
+                <td>1</td>
+                <td>2</td>
+            </tr>
+            <tr> 
+                <td>1</td>
+                <td>2</td>
+            </tr> 
+        </tbody>
+        <tfooter>
+            <tr>
+                <td></td>
+                <td>Total</td>
+            </tr>
+        <tfooter> 
     </table>
     ```
 
