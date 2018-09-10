@@ -221,9 +221,15 @@
 
 ## 5. Links
 
-    ```html
-    <a href="http://google.com">This is a link</a>
+     ```html
+    <a href="https://google.com">This is a link</a>
+    <em>This is an italic text</em>
+    <strong>This is a bold text</strong>
     ```
+
+    > [This is a link](https://google.com)
+    > _This is an italic text_
+    > **This is a bold text**
 
 ## 6. Graphic and Video
 
