@@ -263,7 +263,7 @@
     > [This is a link](https://google.com)
     > _This is an italic text_
     > **This is a bold text**
-    > [**__This is a link, italic and bold text__**](https://google.com)
+    > [**_This is a link, italic and bold text_**](https://google.com)
 
 [^ top](#table-of-content)
 
