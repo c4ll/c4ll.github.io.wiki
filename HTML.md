@@ -18,8 +18,8 @@
 
 1. **Definition**
     ```html
-    Hypertext Markup Language (HTML) is the standard markup language for 
-    creating web pages and web applications. 
+    Hypertext Markup Language (HTML) is the standard markup language
+    for creating web pages and web applications. 
     ```
     ```html
     With Cascading Style Sheets (CSS) and JavaScript, 
@@ -27,12 +27,10 @@
     ```
 
 2. **Real World Examples**
-    ```html
-    www.facebook.com
-    www.google.com
-    www.instagram.com
-    www.youtube.com
-    ```
+    > [www.facebook.com](www.facebook.com)
+    > [www.google.com](www.google.com)
+    > [www.instagram.com](www.instagram.com)
+    > [www.youtube.com](www.youtube.com)
 
 3. **Map of Technology**
 ![Image of HTML, CSS and JavaScript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
@@ -83,8 +81,8 @@
  
     ```html
     <!-- These are tags with attributes -->
-    <p class="blue">
-    <img src="doraemon.jpg">
+    <p class="blue">...</p>
+    <img src="doraemon.jpg" alt="This is image of Doraemon">
     ```
 
     ```html
@@ -141,7 +139,9 @@
 
     ```html
     <!-- This is a paragraph -->
-     <p>TML was made by the World Wide Web Consortium (W3C). There are several versions of HTML. As of September 2018, the current standard of HTML is dubbed HTML 5 and is specifically at version 5.2.</p>
+     <p>TML was made by the World Wide Web Consortium (W3C). 
+        There are several versions of HTML. As of September 2018, 
+        the current standard of HTML is dubbed HTML 5 and is specifically at version 5.2.</p>
     ```
     > TML was made by the World Wide Web Consortium (W3C). There are several versions of HTML. As of September 2018, the current standard of HTML is dubbed HTML 5 and is specifically at version 5.2.
 
@@ -179,7 +179,7 @@
     > 12. Comets
 
     ```html
-    <!-- This is example of an un-ordered list -->
+    <!-- This is an example of un-ordered list -->
     <ul>
         <li>Some of the Programming Languages</li>
         <li>Python</li>
@@ -200,24 +200,30 @@
     ```html
     <!-- This is an example of nested list -->
     <ol>
-        <li>Back-end Programming Language</li>
-        <ul>
-            <li>JAVA</li>
-            <li>PHP</li>
-            <li>Python</li>
-            <li>Ruby</li>
-        </ul>
-        <li>Front-end Programming Language</li>
-        <ul>
-            <li>HTML/CSS</li>
-            <li>JavaScript</li>
-        </ul>
+        <li>
+            Back-end Programming Language
+            <ul>
+                <li>JAVA</li>
+                <li>PHP</li>
+                <li>Python</li>
+                <li>Ruby</li>
+            </ul>
+        </li>
+        <li>
+            Front-end Programming Language
+            <ul>
+                <li>HTML/CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </li>
     </ol>
     ```
 
     > 1. Back-end Programming Language
     >     * JAVA
     >     * PHP
+    >     * Python
+    >     * Ruby
     > 2. Front-end Programming Language
     >     * HTML/CSS
     >     * JavaScript
@@ -250,6 +256,9 @@
 ## 5. Link or Anchor
 
 ```html
+<!-- These are  -->
+<a href="https://google.com">This is a link</a>
+
 <a href="https://google.com">This is a link</a>
 ```
 
@@ -279,6 +288,8 @@
         <img src="doraemon.jpg" alt="This is a picture of Doraemon">
     </a>
     ```
+
+    ![](http://)
 
 4. **Video Embedded**
 
