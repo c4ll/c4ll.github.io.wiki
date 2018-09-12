@@ -276,7 +276,7 @@
 <a href="https://google.com">This is link goes to Google</a>
 ```
 
-> [This link goes to Facebook](https://facebook.com)
+> [This link goes to Facebook](https://facebook.com)  
 > [This is link goes to Google](https://google.com)
 
 ```html
@@ -285,7 +285,7 @@
 <a href="contact-us.html">This is link goes to Contact Us page</a>
 ```
 
-> [This link goes to About Us page](about-us.html)
+> [This link goes to About Us page](about-us.html)  
 > [This is link goes to Contact Us page](contact-us.html)
 
 [^ top](#table-of-content)
