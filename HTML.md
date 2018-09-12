@@ -88,7 +88,7 @@
     ```html
     <!-- These are example of nested tags -->
     <p>
-        <img src="doraemon.jpg" alt="This is Doraemon image">
+        <img src="doraemon.jpg">
     </p>
     ```
 
@@ -200,23 +200,32 @@
     ```html
     <!-- This is an example of nested list -->
     <ol>
+        <!-- Start first list -->
         <li>
             Back-end Programming Language
+            <!-- Start a child list -->
             <ul>
                 <li>JAVA</li>
                 <li>PHP</li>
                 <li>Python</li>
                 <li>Ruby</li>
             </ul>
+            <!-- End a child list -->
         </li>
+        <!-- End first list -->
+        <!-- Start second list -->
         <li>
             Front-end Programming Language
+            <!-- Start a child list -->
             <ul>
                 <li>HTML/CSS</li>
                 <li>JavaScript</li>
             </ul>
+            <!-- End a child list -->
         </li>
+        <!-- End second list -->
     </ol>
+    <!-- End example list -->
     ```
 
     > 1. Back-end Programming Language
@@ -231,6 +240,7 @@
 4. **Blockquote**
 
     ```html
+    <!-- This is an example of blockquote -->
     <blockquote>
         Education is the most powerful weapon which you can use to change the world.
         ~Nelson Mandela
@@ -242,8 +252,13 @@
 5. **Inline Tags**
 
     ```html
+    <!-- This is a link -->
     <a href="https://google.com">This is a link</a>
+
+    <!-- This is an italic text -->
     <em>This is an italic text</em>
+
+    <!-- This is a bold text -->
     <strong>This is a bold text</strong>
     ```
 
@@ -256,13 +271,22 @@
 ## 5. Link or Anchor
 
 ```html
-<!-- These are  -->
-<a href="https://google.com">This is a link</a>
-
-<a href="https://google.com">This is a link</a>
+<!-- These are example of external links -->
+<a href="https://facebook.com">This link goes to Facebook</a>
+<a href="https://google.com">This is link goes to Google</a>
 ```
 
-> [This is a link](https://google.com)
+> [This link goes to Facebook](https://facebook.com)
+> [This is link goes to Google](https://google.com)
+
+```html
+<!-- These are example of internal links -->
+<a href="about-us.html">This is link goes to About Us page</a>
+<a href="contact-us.html">This is link goes to Contact Us page</a>
+```
+
+> [This link goes to About Us page](about-us.html)
+> [This is link goes to Contact Us page](contact-us.html)
 
 [^ top](#table-of-content)
 
