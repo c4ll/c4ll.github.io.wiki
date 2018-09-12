@@ -17,19 +17,17 @@
 ## 1. Introduction
 
 1. **Definition**
-    ```html
-    Hypertext Markup Language (HTML) is the standard markup language
-    for creating web pages and web applications. 
-    ```
-    ```html
-    With Cascading Style Sheets (CSS) and JavaScript, 
-    it forms a triad of cornerstone technologies for the World Wide Web.
-    ```
+
+    > Hypertext Markup Language (HTML) is the standard markup language
+    > for creating web pages and web applications. 
+
+    > With Cascading Style Sheets (CSS) and JavaScript, 
+    > it forms a triad of cornerstone technologies for the World Wide Web.
 
 2. **Real World Examples**
-    > [www.facebook.com](www.facebook.com)
-    > [www.google.com](www.google.com)
-    > [www.instagram.com](www.instagram.com)
+    > [www.facebook.com](www.facebook.com)  
+    > [www.google.com](www.google.com)  
+    > [www.instagram.com](www.instagram.com)  
     > [www.youtube.com](www.youtube.com)
 
 3. **Map of Technology**
@@ -78,18 +76,20 @@
     <br />
     <hr />
     ```
- 
-    ```html
-    <!-- These are tags with attributes -->
-    <p class="blue">...</p>
-    <img src="doraemon.jpg" alt="This is image of Doraemon">
-    ```
 
     ```html
     <!-- These are example of nested tags -->
     <p>
         <img src="doraemon.jpg">
     </p>
+    ```
+
+2. **Tag's attributes**
+
+    ```html
+    <!-- These are tags with attributes -->
+    <p class="blue">...</p>
+    <img src="doraemon.jpg" alt="This is image of Doraemon">
     ```
 
 3. **Comment**
@@ -139,9 +139,9 @@
 
     ```html
     <!-- This is a paragraph -->
-     <p>TML was made by the World Wide Web Consortium (W3C). 
-        There are several versions of HTML. As of September 2018, 
-        the current standard of HTML is dubbed HTML 5 and is specifically at version 5.2.</p>
+     <p>TML was made by the World Wide Web Consortium (W3C). There are 
+        several versions of HTML. As of September 2018,  the current 
+        standard of HTML is dubbed HTML 5 and is specifically at version 5.2.</p>
     ```
     > TML was made by the World Wide Web Consortium (W3C). There are several versions of HTML. As of September 2018, the current standard of HTML is dubbed HTML 5 and is specifically at version 5.2.
 
@@ -251,7 +251,6 @@
 
     <!-- This is a bold text -->
     <strong>This is a bold text</strong>
-    ```
 
     <!-- This is a link -->
     <a href="https://google.com">
@@ -259,6 +258,7 @@
             <em>This is a link, italic and bold text</em>
         </strong>
     </a>
+    ```
 
     > [This is a link](https://google.com)
     > _This is an italic text_
@@ -335,28 +335,33 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 1. **Simple Table**
 
     ```html
-    <!-- One column one row -->
+    <!-- One row one column -->
     <table>
         <tr>
             <td>1</td>
-            <td>2</td>
         </tr>
     </table>
     ```
 
     ```html
-    <!-- Two columns two rows -->
+    <!-- Two rows two columns -->
     <table>
-        <tr>
-            <td>1</td>
-            <td>2</td>
+        <tr> 
+            <td>Harry Potter</td>
+            <td>J. K. Rowling</td>
         </tr>
         <tr>
-            <td>3</td>
-            <td>4</td>
+            <td>Da Vinci Code</td>
+            <td>Dan Brown</td>
         </tr>
     </table>
     ```
+
+    > | Tables   |      Are      |  Cool |
+    > |----------|:-------------:|------:|
+    > | col 1 is |  left-aligned | $1600 |
+    > | col 2 is |    centered   |   $12 |
+    > | col 3 is | right-aligned |    $1 |
 
 2. **Complex Table**
 
@@ -364,24 +369,32 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
     <table>
         <thead>
             <tr>
-                <th>Judul</th>
-                <th>Judul</th>
+                <th>No</th>
+                <th>Title</th>
+                <th>Author</th>
             </tr>
         <thead>
         <tbody>
             <tr> 
                 <td>1</td>
-                <td>2</td>
+                <td>Harry Potter</td>
+                <td>J. K. Rowling</td>
             </tr>
             <tr> 
-                <td>1</td>
                 <td>2</td>
-            </tr> 
+                <td>Da Vinci Code</td>
+                <td>Dan Brown</td>
+            </tr>
+            <tr> 
+                <td>3</td>
+                <td>Chicken Soup for the Soul</td>
+                <td>Some Authors</td>
+            </tr>
         </tbody>
         <tfoot>
             <tr>
-                <td></td>
-                <td>Total</td>
+                <td colspan="2">Total</td>
+                <td>3 books</td>
             </tr>
         <tfoot> 
     </table>
