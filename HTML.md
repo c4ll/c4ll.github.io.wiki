@@ -357,12 +357,6 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
     </table>
     ```
 
-    > | Tables   |      Are      |  Cool |
-    > |----------|:-------------:|------:|
-    > | col 1 is |  left-aligned | $1600 |
-    > | col 2 is |    centered   |   $12 |
-    > | col 3 is | right-aligned |    $1 |
-
 2. **Complex Table**
 
     ```html
@@ -393,12 +387,20 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
         </tbody>
         <tfoot>
             <tr>
-                <td colspan="2">Total</td>
+                <td></td>
+                <td>Total</td>
                 <td>3 books</td>
             </tr>
         <tfoot> 
     </table>
     ```
+
+    > | **No** |     **Title**   |  **Author** |
+    > |---|-------------|---------|
+    > | 1 |  Harry Potter | J. K. Rowling |
+    > | 2 |    Da Vinci Code   |   Dan Brown |
+    > | 3 | Chicken Soup for the Soul |    Some Authors |
+    > |  | Total |    3 books |
 
 [^ top](#table-of-content)
 
