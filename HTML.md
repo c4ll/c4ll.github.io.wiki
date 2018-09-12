@@ -200,32 +200,23 @@
     ```html
     <!-- This is an example of nested list -->
     <ol>
-        <!-- Start first list -->
         <li>
             Back-end Programming Language
-            <!-- Start a child list -->
             <ul>
                 <li>JAVA</li>
                 <li>PHP</li>
                 <li>Python</li>
                 <li>Ruby</li>
             </ul>
-            <!-- End a child list -->
         </li>
-        <!-- End first list -->
-        <!-- Start second list -->
         <li>
             Front-end Programming Language
-            <!-- Start a child list -->
             <ul>
                 <li>HTML/CSS</li>
                 <li>JavaScript</li>
             </ul>
-            <!-- End a child list -->
         </li>
-        <!-- End second list -->
     </ol>
-    <!-- End example list -->
     ```
 
     > 1. Back-end Programming Language
@@ -262,9 +253,17 @@
     <strong>This is a bold text</strong>
     ```
 
+    <!-- This is a link -->
+    <a href="https://google.com">
+        <strong>
+            <em>This is a link, italic and bold text</em>
+        </strong>
+    </a>
+
     > [This is a link](https://google.com)
     > _This is an italic text_
     > **This is a bold text**
+    > [**__This is a link, italic and bold text__**](https://google.com)
 
 [^ top](#table-of-content)
 
@@ -301,13 +300,13 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 2. **Image Tags**
 
     ```html
-    <!-- This is .jpg image -->
+    <!-- This is a .jpg image -->
     <img src="doraemon.jpg">
 
-    <!-- This is .png image -->
+    <!-- This is a .png image -->
     <img src="doraemon.png">
 
-    <!-- This is .gif image -->
+    <!-- This is a .gif image -->
     <img src="doraemon.gif">
     ```
 
