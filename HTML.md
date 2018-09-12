@@ -35,7 +35,7 @@
     ```
 
 3. **Map of Technology**
-![Image of HTML, CSS and JavaScript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png) <!-- .element height="50%" width="50%" -->
+![Image of HTML, CSS and JavaScript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
 
 [^ top](#table-of-content)
 
@@ -64,28 +64,31 @@
 2. **Tags**
      
     ```html
-    <!-- These are double tags -->
+    <!-- These are example of paired tags -->
     <h1>This is a heading 1</h1>
     <p>This is a paragraph</p>
     ```
 
     ```html
-    <!-- These are single tags -->
-    <meta>
+    <!-- These are example of unpaired tags -->
     <img>
-    <img />
     <br>
     <hr>
+
+    <!-- These are example of unpaired tags too -->
+    <img />
+    <br />
+    <hr />
     ```
  
     ```html
-    <!-- Tags with attributes -->
+    <!-- These are tags with attributes -->
     <p class="blue">
     <img src="doraemon.jpg">
     ```
 
     ```html
-    <!-- These are nested tags -->
+    <!-- These are example of nested tags -->
     <p>
         <img src="doraemon.jpg" alt="This is Doraemon image">
     </p>
@@ -138,14 +141,14 @@
 
     ```html
     <!-- This is a paragraph -->
-     <p>Yang memalukan adalah kejahatan, bukan kemiskinan.</p>
+     <p>TML was made by the World Wide Web Consortium (W3C). There are several versions of HTML. As of September 2018, the current standard of HTML is dubbed HTML 5 and is specifically at version 5.2.</p>
     ```
-    > Yang memalukan adalah kejahatan, bukan kemiskinan.
+    > TML was made by the World Wide Web Consortium (W3C). There are several versions of HTML. As of September 2018, the current standard of HTML is dubbed HTML 5 and is specifically at version 5.2.
 
 3. **List**
 
     ```html
-    <!-- This is an ordered list of the Solar System -->
+    <!-- This is an example of ordered list -->
     <ol>
         <li>The Solar System</li>
         <li>Sun</li>
@@ -176,7 +179,7 @@
     > 12. Comets
 
     ```html
-    <!-- This is an unordered list of the Programming Languages -->
+    <!-- This is example of an un-ordered list -->
     <ul>
         <li>Some of the Programming Languages</li>
         <li>Python</li>
@@ -193,6 +196,31 @@
     > * JavaScript
     > * PHP
     > * Go
+
+    ```html
+    <!-- This is an example of nested list -->
+    <ol>
+        <li>Back-end Programming Language</li>
+        <ul>
+            <li>JAVA</li>
+            <li>PHP</li>
+            <li>Python</li>
+            <li>Ruby</li>
+        </ul>
+        <li>Front-end Programming Language</li>
+        <ul>
+            <li>HTML/CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </ol>
+    ```
+
+    > 1. Back-end Programming Language
+    >     * JAVA
+    >     * PHP
+    > 2. Front-end Programming Language
+    >     * HTML/CSS
+    >     * JavaScript
 
 4. **Blockquote**
 
