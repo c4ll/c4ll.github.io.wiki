@@ -35,7 +35,7 @@
     ```
 
 3. **Map of Technology**
-![Image of HTML, CSS and JavaScript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
+![Image of HTML, CSS and JavaScript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png) <!-- .element height="50%" width="50%" -->
 
 [^ top](#table-of-content)
 
