@@ -272,21 +272,21 @@
 
 ```html
 <!-- These are example of external links -->
-<a href="https://facebook.com">This link goes to Facebook</a>
-<a href="https://google.com">This is link goes to Google</a>
+This link goes to <a href="https://facebook.com">Facebook</a>
+This link goes to <a href="https://google.com">Google</a>
 ```
 
-> [This link goes to Facebook](https://facebook.com)  
-> [This is link goes to Google](https://google.com)
+> This link goes to [Facebook](https://facebook.com)  
+> This link goes to [Google](https://google.com)
 
 ```html
 <!-- These are example of internal links -->
-<a href="about-us.html">This is link goes to About Us page</a>
-<a href="contact-us.html">This is link goes to Contact Us page</a>
+This is link goes to <a href="about-us.html">About Us</a> page
+This is link goes to <a href="contact-us.html">Contact Us</a> page
 ```
 
-> [This link goes to About Us page](about-us.html)  
-> [This is link goes to Contact Us page](contact-us.html)
+> This link goes to [About Us](about-us.html) page    
+> This is link goes to [Contact Us](contact-us.html) page  
 
 [^ top](#table-of-content)
 
@@ -299,23 +299,35 @@
     > ###### GIF .gif
 
 2. **Image Tags**
+
     ```html
-    <img src="doraemon.jpg" alt="This is an image of Doraemon">
-    <img src="doraemon.png" alt="This is an image of Doraemon">
-    <img src="doraemon.gif" alt="This is an image of Doraemon">
+    <!-- This is .jpg image -->
+    <img src="doraemon.jpg">
+
+    <!-- This is .png image -->
+    <img src="doraemon.png">
+
+    <!-- This is .gif image -->
+    <img src="doraemon.gif">
     ```
 
 3. **Image Link**
 
     ```html
-    <a href="">
-        <img src="doraemon.jpg" alt="This is a picture of Doraemon">
+    <!-- This is a link with image -->
+    <a href="http://google.com">
+        <img src="doraemon.jpg">
     </a>
     ```
 
-    ![](http://)
-
 4. **Video Embedded**
+
+    ```html
+    <!-- This is an embedded video from YouTube -->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+   ```
+
+    [![Coding without seeing the screen](http://img.youtube.com/vi/EjKuY7ql4Ug/0.jpg)](http://www.youtube.com/watch?v=EjKuY7ql4Ug "Coding without seeing the screen")
 
 [^ top](#table-of-content)
 
