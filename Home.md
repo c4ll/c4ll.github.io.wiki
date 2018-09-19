@@ -12,12 +12,11 @@
   * [**CSS**](../wiki/CSS)
   * [**JavaScript**](../wiki/JavaScript)
   * [**React JS**](../wiki/React-JS)
+  * [**Firebase**](../wiki/Firebase)
   * [**React Native**](../wiki/React-Native)
 * **Supported Curriculum**
-  * [**Copywriting**](../wiki/Copywriting)
   * [**Presentation**](../wiki/Presentation)
-  * [**SEO**](../wiki/SEO)
-  * [**UI / UX**](../wiki/UIUX)
+  * [**UI / UX**](../wiki/UI-UX)
   * [**Git**](../wiki/Git)
 * **Hidden Curriculum**
   * **Collaboration**
@@ -33,7 +32,7 @@
 
 ## Career
 
-* [**Certifications**](../wiki/Certifications)
+* **Certifications**
 * **Curriculum Vitae**
 * **Resume**
 * **Cover Letter**
