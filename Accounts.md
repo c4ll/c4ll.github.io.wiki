@@ -30,7 +30,7 @@
 [^ top](#table-of-content)
 
 ## 5. **Gist**
-   * [Gist](https://atom.io/)
+   * [Gist](https://giist.github.com/)
 
 [^ top](#table-of-content)
 
